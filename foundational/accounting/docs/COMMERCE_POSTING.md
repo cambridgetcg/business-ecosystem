@@ -150,4 +150,4 @@ Refund caps are cumulative per sale line and per fee, for net and tax separately
 - The integrity check re-reads the whole ledger on every delivery, which is fine for fixtures, not for volume.
 - A change to the v1 policy changes what the integrity check re-derives, so it needs a new database marker.
 - Append-only triggers protect ordinary SQL, not a file owner who drops them; the check then still notices changed records. The digest correlates outputs; it is not a signature.
-- Nothing here is activation. A live adapter needs the owner's answers to the prerequisites in [`docs/PORTFOLIO_BOUNDARIES.md`](../../../docs/PORTFOLIO_BOUNDARIES.md).
+- A live adapter needs the owner's answers to the prerequisites in [`docs/PORTFOLIO_BOUNDARIES.md`](../../../docs/PORTFOLIO_BOUNDARIES.md).

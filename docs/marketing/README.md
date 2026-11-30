@@ -118,7 +118,7 @@ The proposed rings follow that split.
 
   Each part is a gate rule. A brand may say it in public only as a claim with evidence, never as a
   badge (a self-made seal can read as third-party certification, CAP 3.52).
-- **One-way links (Yu's word needed).** R3 may list R1 brands. R1 customer journeys don't link into
+- **One-way links (proposed).** R3 may list R1 brands. R1 customer journeys don't link into
   R3, because the hub is two clicks from a personal letter on chillspace.love. This rule covers R1 to
   R3 only. Links between R1 brands (the scanner to Cambridge TCG's shops) follow G4's
   conflict-of-interest rules. eBay listings and Cardmarket offers can't link out at all (RESEARCH
@@ -149,7 +149,7 @@ visual identity" (`apps/rewardspro/extensions/theme-app-extension-rewardspro/cla
 
 | File | Holds | Who changes it |
 |---|---|---|
-| `brand.json` | What `artcraft-brand` reads (schema as SKILL.md documents it). `description` and the share-card titles are public text, so G1–G3 apply to them. | Agents by PR. A new identity reaches Yu in a review pack. |
+| `brand.json` | What `artcraft-brand` reads (schema as SKILL.md documents it). `description` and the share-card titles are public text, so G1–G3 apply to them. | Agents by PR. |
 | `kit/` | What the skill builds from `brand.json`: logos, web icons and share cards, colour tokens, a usage guide and a review sheet | Rebuilt by the skill, never hand-edited |
 | `kernel.toml` | `[meta]` canonical name, banned spellings, status, ring, tier, `review_after`. `[entity]` one sentence plus the 100- and 500-character texts. `[voice]` traits as "X but not Y", words to use or avoid, the RhetorLint ceiling. `[never]` what the brand never says. | Agents draft. Changes to ring, positioning, promise or name need Yu's word. |
 | `claims.toml` | The claims ledger | The Clerk adds rows. A row is `verified` only after its evidence check (§5) and a second session's concurrence. |
@@ -160,8 +160,8 @@ visual identity" (`apps/rewardspro/extensions/theme-app-extension-rewardspro/cla
 **A new brand, step by step.** This is the estate's checklist (agents, 2026-10-27). Each step points
 to the document that owns it, so the list stays short:
 
-1. **The identity.** A new mark or look is Yu's choice, through a review pack (§7). A project
-   without a brand waits for that choice.
+1. **The identity.** Agents propose a new mark or look by PR. It goes public through the review
+   pack and Yu's yes for that channel (§5, steps 5–6).
 2. **The kernel,** in the repo that owns the brand: `brand.json` as
    `~/.kingdom/tools/artcraft-brand/SKILL.md` documents it, then `kernel.toml` and `claims.toml`.
    Set `app.color_scheme` to the schemes the site's pages really support (generator 1.7; `dark` for
@@ -305,9 +305,8 @@ screenshots as the face of each message.
 
 **Yu's word or hand, per act:** posting, publishing and sending; listing edits; merging any PR to
 a main branch that deploys (every monorepo merge deploys RewardsPro production); DNS and mail; turning on analytics; any money, including ads and paid
-generation; Partner, Shopify, Cloudflare and GitBook logins; choosing an identity (through pack
-approval); the R1/R3 link rule. For the marketplaces: opening or converting accounts, Shop
-subscriptions, listings and profile texts, and any Promoted Listings spend. For the scanner: app-store
+generation; Partner, Shopify, Cloudflare and GitBook logins. For the marketplaces: opening or
+converting accounts, Shop subscriptions, listings and profile texts, and any Promoted Listings spend. For the scanner: app-store
 enrolment and fees, creating app records (which reserves a name), submitting and releasing builds,
 and letters to Bandai, Cardmarket, EPN and price-data vendors.
 
@@ -329,7 +328,7 @@ collection, and never copied into notes, memory or journals.
    `rp-name-spelling`; #1 in App Store search, against #103 for "rewards pro"). The app's own TOML
    name is still "Rewards Pro" and changes only through `shopify app deploy` (Yu's hand);
    requirement 4.1.1 accepts a listing name "similar" to it meanwhile. Add the one-way link rule as
-   a Yu-word item.
+   a proposal.
 3. **AGENT (RewardsPro lane).** Open the P0-8 PR (`rp-p0-8-extension`, an agents' call). A merge to
    main deploys RewardsPro production (`apps/rewardspro/CLAUDE.md`), so Yu merges, or the lane
    merges only under a brief that says so. The same holds for every monorepo PR below.

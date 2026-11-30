@@ -136,7 +136,7 @@ Each entry gives:
   - clear space tied to a unit of the mark;
   - minimum size of about 20 px tall on screen (a common brand-guide convention, **unverified** as a
     standard).
-- **Gate:** G5 (colours within tokens, single artboard). Yu approves the look in a review pack.
+- **Gate:** G5 (colours within tokens, single artboard).
 
 **A2. Web favicon set**
 - **Why:** the browser tab, bookmarks and home screen. On 2026-10-20 RewardsPro served only a
